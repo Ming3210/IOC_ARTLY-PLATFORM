@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: artly-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/artly?currentSchema=public
+    username: postgres
+    password: 123456
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+#      ddl-auto: create
+        # Thêm 2 dòng này để xem Hibernate có generate DDL không
+      generate-ddl: true  # ← thêm dòng này
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL}
+    password: ${PASS}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+        debug: true
+  jwt:
+    secret: ${JWT_SECRET}
+    refresh: ${JWT_REFRESH}
+    expire: ${JWT_EXPIRE}
+
+unsplash:
+  access-key: 4QDC4m6wsIaWlh4yArsZTVL54TORBrV93W7g5lLGrEw
+server:
+  port: 8080

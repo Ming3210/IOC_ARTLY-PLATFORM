@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/cd06546b-077f-4886-bb68-ef0f60b82375/console_1.sql" dialect="PostgreSQL" />
+  </component>
+</project>
